@@ -12,8 +12,6 @@ A remake of Spider-Man 2 rebuilt using the Fahrenheit (PS2) engine and gameplay 
 ## Base Gameplay
 [![Fahrenheit - fight with the Oracle](https://img.youtube.com/vi/Bjnt86uKbbI/hqdefault.jpg)](https://ytembed.macosxjs.com/?QmpudDg2dUtiYkk)
 
-![https://i.ytimg.com/vi/3E0EUu01tw/maxresdefault.jpg](https://i.ytimg.com/vi/_3E0EUu01tw/hqdefault.jpg)
-
 [![Let's Play Fahrenheit Indigo Prophecy Remastered 2015](https://img.youtube.com/vi/6Wqim03TWD8/hqdefault.jpg)](https://ytembed.macosxjs.com/?NldxaW0wM1RXRDg)
 
 [![Exploring the Spider-Man 4 Cancelled Wii Prototype](https://img.youtube.com/vi/cIp8n34y_GY/hqdefault.jpg)](https://ytembedxyz.netlify.app/?Y0lwOG4zNHlfR1k)
