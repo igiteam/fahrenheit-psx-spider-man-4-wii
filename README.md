@@ -1,12 +1,12 @@
-# fahrenheit-psx-spider-man-2-psx
-## Fahrenheit PS2 – Spider-Man 2 Remake
+# fahrenheit-psx-spider-man-4-wii
+## Fahrenheit PS2 – Spider-Man 4 Wii Remake
 A remake of Spider-Man 2 rebuilt using the Fahrenheit (PS2) engine and gameplay mechanics. Reimagines the Spider-Man 2 experience as a cinematic, story-driven superhero adventure, combining Fahrenheit's interactive storytelling, character interactions, dialogue choices, investigation mechanics, and cinematic sequences with Spider-Man's web-slinging, wall-crawling, crime-fighting, and superhero abilities.
 
 ## Github Treeview
-[https://treegit.macosxjs.com/?url=igiteam/fahrenheit-psx-spider-man-2-psx](https://treegit.macosxjs.com/?url=igiteam/fahrenheit-psx-spider-man-2-psx)
+[https://treegit.macosxjs.com/?url=igiteam/fahrenheit-psx-spider-man-4-wii](https://treegit.macosxjs.com/?url=igiteam/fahrenheit-psx-spider-man-4-wii)
 
 ## Github Tree Api Direct JSON
-[https://api.github.com/repos/igiteam/fahrenheit-psx-spider-man-2-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/fahrenheit-psx-spider-man-2-psx/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/fahrenheit-psx-spider-man-4-wii/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/fahrenheit-psx-spider-man-4-wii/git/trees/main?recursive=1)
 
 
 ## Base Gameplay
@@ -16,11 +16,10 @@ A remake of Spider-Man 2 rebuilt using the Fahrenheit (PS2) engine and gameplay 
 
 [![Let's Play Fahrenheit Indigo Prophecy Remastered 2015](https://img.youtube.com/vi/6Wqim03TWD8/hqdefault.jpg)](https://ytembed.macosxjs.com/?NldxaW0wM1RXRDg)
 
-[![Spider-Man 2 (2004) Original Trailer FHD](https://img.youtube.com/vi/kficMW9vu8M/hqdefault.jpg)](https://ytembed.macosxjs.com/?a2ZpY01XOXZ1OE0)
+[![Exploring the Spider-Man 4 Cancelled Wii Prototype](https://img.youtube.com/vi/cIp8n34y_GY/hqdefault.jpg)](https://ytembedxyz.netlify.app/?Y0lwOG4zNHlfR1k)
 
-[![Spider-Man 2 2004 - All Cutscenes 1080p](https://img.youtube.com/vi/O3w__Wi4yiE/maxresdefault.jpg)](https://ytembed.macosxjs.com/?TzN3X19XaTR5aUU)
+[![SPIDER-MAN 4 – First Trailer (2026) Tobey Maguire, Sam Raimi | AI Concept](https://img.youtube.com/vi/36M3qJvckqs/hqdefault.jpg)](https://ytembedxyz.netlify.app/?MzZNM3FKdmNrcXM)
 
-[![PS2 Spider-Man 2 The Game 2004 Rhino Boss Fight](https://img.youtube.com/vi/AuH0hmTsq6o/maxresdefault.jpg)](https://ytembed.macosxjs.com/?QXVIMGhtVHNxNm8)
 
 
 ## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
@@ -32,7 +31,7 @@ A remake of Spider-Man 2 rebuilt using the Fahrenheit (PS2) engine and gameplay 
 ## Reference links
 [![Spider-Man 2 (Xbox)](https://raw.githubusercontent.com/igiteam/opentobey-spiderman-trilogy/refs/heads/master/spider-man-2-xbox-cover.png)](https://vimm.net/vault/26781)
 
-[![Fahrenheit PSX](https://raw.githubusercontent.com/igiteam/fahrenheit-psx-spider-man-2-psx/refs/heads/main/fahrenheit.png)](https://vimm.net/vault/66665)
+[![Fahrenheit PSX](https://raw.githubusercontent.com/igiteam/fahrenheit-psx-spider-man-4-wii/refs/heads/main/fahrenheit.png)](https://vimm.net/vault/66665)
 
 <div align="center">
 
