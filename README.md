@@ -18,7 +18,7 @@ A remake of Spider-Man 2 rebuilt using the Fahrenheit (PS2) engine and gameplay 
 
 [![SPIDER-MAN 4 – First Trailer (2026) Tobey Maguire, Sam Raimi | AI Concept](https://img.youtube.com/vi/36M3qJvckqs/hqdefault.jpg)](https://ytembedxyz.netlify.app/?MzZNM3FKdmNrcXM)
 
-
+[![I Turned Sam Raimi's Spider-Man 4 Into a Real Movie (With AI)](https://img.youtube.com/vi/IbU7Z8PlkiQ/maxresdefault.jpg)](https://ytembedxyz.netlify.app/?SWJVN1o4UGxraVE)
 
 ## WS11WineCX20.0.4 (macOS Big Sur 32-bit)
 
